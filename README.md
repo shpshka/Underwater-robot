@@ -6,6 +6,7 @@ Underwater robot project with:
 - Arduino motor controller
 - Python hand-tracking gripper control
 - YOLOv5 underwater object detector with trained weights
+- STL files for 3D-printed body parts
 
 ## Project layout
 
@@ -22,6 +23,12 @@ ai/yolov5/
   data.yaml
   requirements-ai.txt
   runs/train/exp7/weights/best.pt
+
+cad/stl/
+  front_top.stl
+  front_bottom.stl
+  rear_stacked_4pcs.stl
+  main_body_v3.stl
 ```
 
 ## AI setup
@@ -109,3 +116,7 @@ dataset/trash_ICRA19/dataset/
 ```
 
 `ai/yolov5/data.yaml` is configured for that relative location.
+
+## CAD files
+
+Printable STL files are stored in `cad/stl/`. See `cad/README.md` for part names and approximate dimensions.
