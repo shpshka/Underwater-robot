@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv_local/
+venv/
+
+# Local archives and generated files
+*.zip
+*.rar
+*.7z
+
+# YOLO runtime output
+ai/yolov5/runs/detect*/
+ai/yolov5/runs/val*/
+ai/yolov5/runs/predict*/
+
+# Local datasets are large and should be kept outside git.
+dataset/
+datasets/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

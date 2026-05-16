@@ -1,0 +1,7 @@
+path: ../../dataset/trash_ICRA19/dataset
+train: train
+val: val
+test: test
+
+nc: 3
+names: ['plastic', 'rov', 'bio']
